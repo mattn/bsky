@@ -49,9 +49,9 @@ COMMANDS:
 
 GLOBAL OPTIONS:
    -a value       profile name
-   -V             verbose (default: false)
+   -v             verbose (default: false)
    --help, -h     show help
-   --version, -v  print the version
+   --version, -V  print the version
 ```
 
 ```
