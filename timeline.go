@@ -111,7 +111,7 @@ func doTimeline(cCtx *cli.Context) error {
 				cursor = ""
 			}
 		} else {
-			resp, err := bsky.FeedGetTimeline(context.TODO(), xrpcc, "reverse-chronological", cursor, n)
+			resp, err := bsky.FeedGetTimeline(context.TODO(), xrpcc, "reverse-chronological", cursor, n, "")
 			if err != nil {
 				return fmt.Errorf("cannot get timeline: %w", err)
 			}

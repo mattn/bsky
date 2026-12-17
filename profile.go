@@ -271,7 +271,7 @@ func doFollows(cCtx *cli.Context) error {
 
 	var cursor string
 	for {
-		follows, err := bsky.GraphGetFollows(context.TODO(), xrpcc, arg, cursor, 100)
+		follows, err := bsky.GraphGetFollows(context.TODO(), xrpcc, arg, cursor, 100, "")
 		if err != nil {
 			return fmt.Errorf("getting record: %w", err)
 		}
@@ -316,7 +316,7 @@ func doFollowers(cCtx *cli.Context) error {
 
 	var cursor string
 	for {
-		followers, err := bsky.GraphGetFollowers(context.TODO(), xrpcc, arg, cursor, 100)
+		followers, err := bsky.GraphGetFollowers(context.TODO(), xrpcc, arg, cursor, 100, "")
 		if err != nil {
 			return fmt.Errorf("getting record: %w", err)
 		}
