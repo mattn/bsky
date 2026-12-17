@@ -98,7 +98,7 @@ func doMcp(cCtx *cli.Context) error {
 					cursor = ""
 				}
 			} else {
-				resp, err := bsky.FeedGetTimeline(ctx, xrpcc, "reverse-chronological", cursor, n)
+				resp, err := bsky.FeedGetTimeline(ctx, xrpcc, "reverse-chronological", cursor, n, "")
 				if err != nil {
 					return mcp.NewToolResultError(fmt.Sprintf("cannot get timeline: %v", err)), nil
 				}
